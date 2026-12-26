@@ -830,14 +830,15 @@
     }
 
     .polaroid-img {
-      width: 100%;
-      aspect-ratio: 4 / 3;
-      object-fit: cover;
-      border-radius: 8px;
-      display: block;
-      cursor: pointer;
-      background: #e2e8f0;
-    }
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  object-position: center;
+  background: #14182f;
+  border-radius: 8px;
+  display: block;
+  cursor: pointer;
+}
 
     .polaroid-caption {
       font-family: Georgia, serif;
@@ -906,12 +907,21 @@
       text-align: center;
     }
 
+    .polaroid-img.frame-top {
+  object-fit: cover;
+  object-position: 50% 20%;
+}
+
     .lightbox-img {
-      max-width: 100%;
-      max-height: 72dvh;
-      border-radius: 14px;
-      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
-    }
+  width: auto;
+  height: auto;
+  max-width: 92vw;
+  max-height: 72dvh;
+  object-fit: contain;
+  object-position: center;
+  border-radius: 14px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+}
 
     .lightbox-caption {
       color: var(--gold);
